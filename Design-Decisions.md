@@ -1,4 +1,4 @@
-# Database
+## Database
 
 The database as currently designed is a graph structure, with nodes, edges, and history tables. The nodes table stores the devices and paths, the edges table stores edges between the nodes, and the history table stores device_id, path_id, time, and value. The value field there is a jsonb value, so can store text, numbers, etc. Views transform these tables into more SQL-friendly table structures - devices, dataitems, history_text, and history_float. 
 
